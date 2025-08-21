@@ -1,12 +1,11 @@
-# React + Vite
+## How to run
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1. `npm install` or `npm i` to install all packages
+2. `npm run dev` to run the web app
 
-Currently, two official plugins are available:
+The app runs on port **3000** and can be accessed using `http://localhost:3000` URL in your local device.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Output
+<img width="529" height="381" alt="image" src="https://github.com/user-attachments/assets/c4c97a31-0ef0-472b-bec0-5a8e1193f259" />
+<img width="477" height="346" alt="image" src="https://github.com/user-attachments/assets/12384723-0830-45f9-8926-7358ad3d9fb4" />
+<img width="555" height="344" alt="image" src="https://github.com/user-attachments/assets/c7fa67c4-50d3-401b-bf2b-d35b26d8c7d6" />
